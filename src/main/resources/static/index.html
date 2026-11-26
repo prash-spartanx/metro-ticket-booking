@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Metro Ticket Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🚇 Metro Ticket Booking</h1>
+    <p>Book your journey with ease</p>
+</header>
+
+<main class="container">
+
+
+    <section class="card">
+
+        <h2>Book Your Ticket</h2>
+
+        <div class="form-group">
+
+            <label for="source">Source Station</label>
+
+            <select id="source">
+                <option value="">Select source station</option>
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="destination">Destination Station</label>
+
+            <select id="destination">
+                <option value="">Select destination station</option>
+            </select>
+
+        </div>
+
+        <div class="fare-box">
+
+            <span>Ticket Fare</span>
+
+            <h2 id="fare">₹0</h2>
+
+        </div>
+
+        <button id="buyButton" onclick="bookTicket()">
+            Buy Ticket
+        </button>
+
+    </section>
+
+
+
+    <section class="card" id="ticketSection">
+
+        <h2>Your Ticket</h2>
+
+        <p class="description">
+            Your ticket ID is valid for 18 hours and can be used
+            once for entry and once for exit.
+        </p>
+
+        <div class="ticket-details">
+
+            <p>
+                <strong>Ticket ID</strong>
+            </p>
+
+            <div class="ticket-id" id="ticketId">
+                No ticket booked yet
+            </div>
+
+            <p>
+                <strong>Journey:</strong>
+                <span id="journey">-</span>
+            </p>
+
+            <p>
+                <strong>Fare:</strong>
+                <span id="ticketFare">-</span>
+            </p>
+
+            <p>
+                <strong>Expires At:</strong>
+                <span id="expiry">-</span>
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="card">
+
+        <h2>Validate Ticket</h2>
+
+        <div class="form-group">
+
+            <label for="validateTicketId">
+                Enter Ticket ID
+            </label>
+
+            <input
+                    type="text"
+                    id="validateTicketId"
+                    placeholder="Enter your ticket UUID"
+            >
+
+        </div>
+
+        <div class="button-group">
+
+            <button class="entry-button" onclick="validateEntry()">
+                Enter Station
+            </button>
+
+            <button class="exit-button" onclick="validateExit()">
+                Exit Station
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <div id="message" class="message"></div>
+
+</main>
+
+<footer>
+    <p>Metro Ticket Booking System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
